@@ -14,6 +14,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   licence (it was a pointer file, which both read as no licence). The
   terms do not change: Apache-2.0 OR MIT, with the MIT option in
   `LICENSE-MIT`.
+- `poetry.lock` takes the open Dependabot updates, with the hashed
+  `requirements/*.txt` exports regenerated from it:
+  typing-inspection 0.4.5, coverage 7.16.2 on Python 3.10 and 7.18.0
+  on 3.11 and later, markdown-it-py 4.3.0, pyyaml 6.0.4,
+  packaging 26.4, librt 0.17.0 (with mypy-extensions 1.2.0, which it
+  requires), lxml 6.2.1, iniconfig 2.3.1, tzdata 2026.6 and
+  pluggy 1.7.0.
 
 ## [0.0.37] - 2026-11-28
 
